@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francisco Neria | Página personal</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Mi página personal</h1>
+        <p>Ingeniería en Tecnologías de la Información y Comunicaciones</p>
+    </header>
+    <main>
+        <section id="perfil">
+            <h2>Francisco Neria</h2>
+            <img src="img/francisco-neria.jpeg"
+                 alt="Fotografía de Francisco Neria"
+                 width="200">
+                 
+            <h3>Datos personales y académicos</h3>
+            <p><strong>Matrícula:</strong> 260110521</p>
+            <p><strong>Correo institucional:</strong> 260110521@itsoeh.edu.mx</p>
+            <p><strong>Usuario de GitHub:</strong> FranciscoND521</p>
+            
+            <h3>Mi formación académica</h3>
+            <p>
+                Estudiante de Ingeniería en Tecnologías de la Información
+                y Comunicaciones en el Instituto Tecnológico Superior
+                del Occidente del Estado de Hidalgo (ITSOEH).
+            </p>
+            
+            <h3>Mi participación en el Proyecto Integrador 1A</h3>
+            <p>
+                En el desarrollo de este proyecto colaborativo desempeñé un papel fundamental en el desarrollo de software y en el control de versiones con Git/GitHub, destacando las siguientes aportaciones:
+            </p>
+            <ul>
+                <li>
+                    <strong>T09 — Programación en Java del Problema 2 (Módulo Financiero-Lógico):</strong> 
+                    Fui el responsable de codificar e implementar la solución completa del software en el archivo <code>problemas/problema-2/src/Problema2.java</code>. Desarrollé la arquitectura del programa integrando:
+                    <ul>
+                        <li><strong>Blindaje de datos:</strong> Implementé mecanismos robustos con ciclos <code>while</code> y métodos de <code>Scanner</code> (<code>hasNextDouble</code> y <code>hasNextInt</code>) para evitar que la aplicación colapse ante entradas inválidas, controlando además que el precio sea mayor a cero y evitando desbordamientos de memoria con límites sobre <code>Double.MAX_VALUE</code>.</li>
+                        <li><strong>Lógica Proposicional:</strong> Diseñé la evaluación de las condiciones booleanas <em>P</em> (Estudiante acreditado) y <em>Q</em> (Catálogo educativo), implementando de forma óptima el operador lógico bit a bit/exclusivo <code>^</code> (<strong>XOR</strong>) en Java para aplicar el 8% de impuesto reducido cuando solo una condición es verdadera, el 0% con conjunción lógica (<strong>AND</strong>), y el 16% de gravamen general por defecto.</li>
+                        <li><strong>Modularidad y Formato:</strong> Creé el método reusable <code>leerProposicion</code> para estandarizar la interacción por consola y utilicé <code>printf</code> para generar un ticket financiero desglosado con redondeo estricto a dos decimales.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Colaboración Técnica y Soporte para Casos de Prueba:</strong> 
+                    Trabajé de forma coordinada con el responsable de pruebas (T11) y documentación (T10), proveyendo un código ejecutable, documentado con comentarios internos y verificando que los 10 casos de prueba manuales arrojaran exactamente los mismos resultados esperados.
+                </li>
+                <li>
+                    <strong>Flujo de Trabajo Git:</strong> 
+                    Gestioné el desarrollo mediante la rama dedicada <code>java/problema-2</code>, resolviendo divergencias locales de forma limpia e integrando la solución a la rama principal mediante Pull Request revisado por el equipo.
+                </li>
+            </ul>
+
+            <h3>Mis enlaces</h3>
+            <p>
+                <a href="https://github.com/FranciscoND521" target="_blank">
+                    Consultar mi perfil de GitHub
+                </a>
+            </p>
+            <p>
+                <a href="https://github.com/JeesieGress-ITSOEH/Proyecto_1A"
+                   target="_blank">
+                    Consultar el repositorio del Proyecto Integrador 1A
+                </a>
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>Francisco Neria - 2026</p>
+    </footer>
+</body>
+</html>
